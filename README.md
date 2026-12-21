@@ -7,6 +7,9 @@
 Yogyakarta, Indonesia · Open to Remote & Relocation
 
 <p>
+  <a href="https://pungkyrama.github.io"><img src="https://img.shields.io/badge/Portfolio-pungkyrama.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://pungkyrama.github.io/cv/CV_Pungky_Rama_EN.pdf"><img src="https://img.shields.io/badge/CV-English%20PDF-0F172A?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="English CV" /></a>
+  <a href="https://www.threads.com/@pungkyrama"><img src="https://img.shields.io/badge/Threads-%40pungkyrama-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
   <a href="mailto:pungkyrama@gmail.com"><img src="https://img.shields.io/badge/Email-pungkyrama%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/pungkyrama"><img src="https://img.shields.io/badge/GitHub-pungkyrama-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-059669?style=flat-square" alt="Open to Opportunities" />
@@ -32,7 +35,7 @@ I focus on **clean architecture**, **database integrity**, **clear separation of
 
 ### AUFICA — Accounting & Financial Reporting Platform
 
-> *Note: The source repository is currently private while in active development. Below is an overview of its purpose, architecture, and verified progress.*
+> *Note: The source repository is currently private while in active development. Below is an overview of its purpose, architecture, and verified progress — see also the [visual architecture overview](https://pungkyrama.github.io/#aufica).*
 
 **AUFICA** is a web-based accounting and financial reporting application designed for **service, trading, and manufacturing businesses** in Indonesia. It enables business owners and team members to record evidence, review journals, and trace account balances from one consistent ledger, while platform administrators manage services through a separate admin application.
 
@@ -53,7 +56,7 @@ All public repositories below are organized into dedicated frontend/backend repo
 | Project | Overview | Stack | Status & Links |
 | :--- | :--- | :--- | :--- |
 | **[KosmikPod](https://github.com/kosmikpod-deploy-container)** | Cloud container provisioning control plane, atomic IDR billing ledger, QRIS sandbox integration, and OpenAI-compatible AI gateway with health/Docker probes | `Go 1.27` `React 19` `TypeScript` `Vite` `PostgreSQL 16` `Redis 7` `Docker` | Active POC · [Backend](https://github.com/kosmikpod-deploy-container/backend-go) · [Frontend](https://github.com/kosmikpod-deploy-container/frontend-react) [![Backend CI](https://github.com/kosmikpod-deploy-container/backend-go/actions/workflows/ci.yml/badge.svg)](https://github.com/kosmikpod-deploy-container/backend-go/actions/workflows/ci.yml) [![Frontend CI](https://github.com/kosmikpod-deploy-container/frontend-react/actions/workflows/ci.yml/badge.svg)](https://github.com/kosmikpod-deploy-container/frontend-react/actions/workflows/ci.yml) |
-| **[Warticket](https://github.com/ticketing-system-platform)** | Multi-role online event ticketing platform with separated Organizer & Buyer flows, ticket tiers, pessimistic quota locks, and Midtrans Snap payment webhooks | `Laravel 13` `PHP` `React 19` `Tailwind CSS 4` `Docker` `Midtrans` | **[Live Demo](https://warticket.my.id)** · [Backend](https://github.com/ticketing-system-platform/backend-ticketing-system) · [Frontend](https://github.com/ticketing-system-platform/ticketing-system-frontend) [![Frontend CI](https://github.com/ticketing-system-platform/ticketing-system-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/ticketing-system-platform/ticketing-system-frontend/actions/workflows/ci.yml) |
+| **[Warticket](https://github.com/ticketing-system-platform)** | Multi-role online event ticketing platform with separated Organizer & Buyer flows, ticket tiers, pessimistic quota locks, and Midtrans Snap payment webhooks | `Laravel 13` `PHP` `React 19` `Tailwind CSS 4` `Docker` `Midtrans` | **[Case Study & 8 Screens](https://pungkyrama.github.io/#warticket)** · [Backend](https://github.com/ticketing-system-platform/backend-ticketing-system) · [Frontend](https://github.com/ticketing-system-platform/ticketing-system-frontend) [![Frontend CI](https://github.com/ticketing-system-platform/ticketing-system-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/ticketing-system-platform/ticketing-system-frontend/actions/workflows/ci.yml) |
 | **[Gesi Fresh Shopee](https://github.com/SHOPEE-INTREGATED)** | Seller dashboard, HPP pricing calculator, and REST API integration prototype for Shopee Open Platform v2 workflows (catalog, orders & pricing) | `Laravel 13` `PHP` `React` `TypeScript` `PostgreSQL` `Postman` | Prototype · [Backend](https://github.com/SHOPEE-INTREGATED/backend-laravel) · [Frontend](https://github.com/SHOPEE-INTREGATED/frontend-reactts-user) [![Backend CI](https://github.com/SHOPEE-INTREGATED/backend-laravel/actions/workflows/ci.yml/badge.svg)](https://github.com/SHOPEE-INTREGATED/backend-laravel/actions/workflows/ci.yml) [![Frontend CI](https://github.com/SHOPEE-INTREGATED/frontend-reactts-user/actions/workflows/ci.yml/badge.svg)](https://github.com/SHOPEE-INTREGATED/frontend-reactts-user/actions/workflows/ci.yml) |
 | **[Sevaniq AI](https://github.com/sevaniq-ai)** | Multi-tenant AI-native customer support SaaS with real-time WebSockets, Gemini AI copilot/triage, and an isolated Platform Founder Admin SPA | `NestJS` `Next.js 16` `React 19` `Vite` `TypeScript` `Prisma` `PostgreSQL` | R&D (Paused for AI cost review) · [API](https://github.com/sevaniq-ai/backend-nestjs) · [Tenant Web](https://github.com/sevaniq-ai/frontend-nextjs-user) · [Admin SPA](https://github.com/sevaniq-ai/frontend-react-admin) [![API CI](https://github.com/sevaniq-ai/backend-nestjs/actions/workflows/ci.yml/badge.svg)](https://github.com/sevaniq-ai/backend-nestjs/actions/workflows/ci.yml) |
 | **[Larashop](https://github.com/pungkyrama/larashop-ecommerce-)** | Full-stack e-commerce platform featuring Laravel REST API, Sanctum authentication, React storefront, and responsive Tailwind CSS UI | `Laravel 13` `Sanctum` `PHP` `React 19` `Tailwind CSS 4` | Full-Stack Project · [Repository](https://github.com/pungkyrama/larashop-ecommerce-) |
@@ -112,6 +115,6 @@ All public repositories below are organized into dedicated frontend/backend repo
 <div align="center">
 
 Interested in working together or discussing a Junior Full-Stack / Backend / Frontend role?  
-Reach me anytime at **[pungkyrama@gmail.com](mailto:pungkyrama@gmail.com)**.
+Explore my **[Portfolio](https://pungkyrama.github.io)**, download my **[English CV (PDF)](https://pungkyrama.github.io/cv/CV_Pungky_Rama_EN.pdf)**, or reach me anytime at **[pungkyrama@gmail.com](mailto:pungkyrama@gmail.com)**.
 
 </div>
