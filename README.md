@@ -9,6 +9,7 @@ Yogyakarta, Indonesia · Open to Remote & Relocation
 <p>
   <a href="https://pungkyrama.github.io"><img src="https://img.shields.io/badge/Portfolio-pungkyrama.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://pungkyrama.github.io/cv/CV_Pungky_Rama_EN.pdf"><img src="https://img.shields.io/badge/CV-English%20PDF-0F172A?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="English CV" /></a>
+  <a href="https://www.linkedin.com/in/pungkyrama"><img src="https://img.shields.io/badge/LinkedIn-pungkyrama-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.threads.com/@pungkyrama"><img src="https://img.shields.io/badge/Threads-%40pungkyrama-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
   <a href="mailto:pungkyrama@gmail.com"><img src="https://img.shields.io/badge/Email-pungkyrama%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/pungkyrama"><img src="https://img.shields.io/badge/GitHub-pungkyrama-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
