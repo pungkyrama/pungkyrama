@@ -2,7 +2,7 @@
 
 # Pungky Rama
 
-**Junior Full-Stack Programmer** · Go · TypeScript · React · NestJS · Laravel · Docker
+**Full-Stack Programmer** · Go · TypeScript · React · NestJS · Laravel · Docker
 
 Yogyakarta, Indonesia · Open to Remote & Relocation
 
@@ -22,13 +22,13 @@ Yogyakarta, Indonesia · Open to Remote & Relocation
 
 ## About Me
 
-I am a **Junior Full-Stack Programmer** with **1 year of hands-on independent and project-based experience** building end-to-end web applications across **Go**, **NestJS**, **Laravel**, **Next.js**, **React**, and **TypeScript**.
+I am a **Full-Stack Programmer** with **1 year of hands-on independent and project-based experience** building end-to-end web applications across **Go**, **NestJS**, **Laravel**, **Next.js**, **React**, and **TypeScript**.
 
 I focus on **clean architecture**, **database integrity**, **clear separation of user and admin interfaces**, and **containerized delivery** with Docker, Nginx, and GitHub Actions CI/CD — turning real business workflows (cloud provisioning, event ticketing, marketplace operations, AI helpdesk, and financial accounting) into maintainable software.
 
 - **Location:** Yogyakarta, Indonesia *(open to remote work and relocation)*
 - **Languages:** Indonesian (Native) · English (Technical — API docs & engineering references)
-- **Target Roles:** Junior Full-Stack Developer · Backend Developer (Go / Laravel / NestJS) · Frontend Developer (React / Next.js / TypeScript)
+- **Target Roles:** Full-Stack Programmer · Backend Developer (Go / Laravel / NestJS) · Frontend Developer (React / Next.js / TypeScript)
 
 ---
 
@@ -115,7 +115,7 @@ All public repositories below are organized into dedicated frontend/backend repo
 
 <div align="center">
 
-Interested in working together or discussing a Junior Full-Stack / Backend / Frontend role?  
+Interested in working together or discussing a Full-Stack Programmer / Backend / Frontend role?  
 Explore my **[Portfolio](https://pungkyrama.github.io)**, download my **[English CV (PDF)](https://pungkyrama.github.io/cv/CV_Pungky_Rama_EN.pdf)**, or reach me anytime at **[pungkyrama@gmail.com](mailto:pungkyrama@gmail.com)**.
 
 </div>
