@@ -2,7 +2,7 @@
 
 # Pungky Rama
 
-### Full-Stack Programmer
+### Full-Stack Developer
 
 Go · Laravel · NestJS · React · Next.js · TypeScript · PostgreSQL · Docker
 
